@@ -1,2 +1,5 @@
 _src/audio/
 __pycache__/
+
+.vercel
+.env*
