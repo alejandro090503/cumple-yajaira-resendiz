@@ -1079,6 +1079,11 @@ html body .hy-foto{left:-1%;top:68.5%;width:50%;aspect-ratio:1.08;padding:0;bord
   background:#fff;box-shadow:0 14px 26px -12px rgba(75,47,168,.45);transform:none;z-index:4;overflow:hidden}
 .hy-foto img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
 .hy-gorro{width:13%;left:8%;top:63.5%;z-index:5;--r:-8deg}
+
+/* títulos de sección en letras recortadas */
+html body h2.yr-tit{font-size:clamp(24px,7.4vw,32px)!important;line-height:1.2!important;margin:0 auto 14px!important;
+  background:none!important;-webkit-text-fill-color:initial!important;color:#141018!important;text-shadow:none!important;letter-spacing:0!important;transform:rotate(-2deg)}
+html body h2.yr-tit b{-webkit-text-fill-color:currentColor}
 </style>
 </head>
 <!-- PORTADA: papel + collage (sin sobre; si se pide, SOBRE_IMAGEN / SOBRE_VIDEO) -->
@@ -1154,7 +1159,7 @@ html body .hy-foto{left:-1%;top:68.5%;width:50%;aspect-ratio:1.08;padding:0;bord
     <p class="s-fecha s-rv">12 · Diciembre · 2026</p>
     <div class="spark-rule s-rv" aria-hidden="true"></div>
     <p class="eyebrow s-rv">Faltan</p>
-    <h2 class="sec-title" data-words>Cuenta Regresiva</h2>
+    <h2 class="yr-ransom yr-tit sec-title" aria-label="Cuenta Regresiva"><b>C</b><b>u</b><b>E</b><b>N</b><b>t</b><b>a</b><br><b>R</b><b>E</b><b>g</b><b>R</b><b>E</b><b>s</b><b>I</b><b>v</b><b>a</b></h2>
     <div class="s-cd s-rv" role="timer" aria-label="Tiempo restante para la fiesta">
       <div class="s-cd-seg"><span class="s-cd-n" id="sCdD">00</span><span class="s-cd-l">Días</span></div>
       <span class="s-cd-sep" aria-hidden="true">:</span>
@@ -1171,7 +1176,7 @@ html body .hy-foto{left:-1%;top:68.5%;width:50%;aspect-ratio:1.08;padding:0;bord
 <section id="s-ubicacion" class="s-sec" aria-label="Ubicación">
   <div class="sec-in s-center">
     <div class="spark-rule s-rv" aria-hidden="true"></div>
-    <h2 class="sec-title" data-words>Ubicación</h2>
+    <h2 class="yr-ransom yr-tit sec-title" aria-label="Ubicación"><b>U</b><b>b</b><b>i</b><b>C</b><b>a</b><b>c</b><b>I</b><b>ó</b><b>n</b></h2>
     <div class="s-rv">
       <div class="s-lev">
         <article class="s-card s-loc" tabindex="-1">
@@ -1193,7 +1198,7 @@ html body .hy-foto{left:-1%;top:68.5%;width:50%;aspect-ratio:1.08;padding:0;bord
 <section id="s-calendario" class="s-sec" aria-label="Guardar la fecha">
   <div class="sec-in s-center">
     <p class="eyebrow s-rv">No lo olvides</p>
-    <h2 class="sec-title" data-words>Guárdalo</h2>
+    <h2 class="yr-ransom yr-tit sec-title" aria-label="Guárdalo"><b>G</b><b>u</b><b>á</b><b>R</b><b>d</b><b>a</b><b>L</b><b>o</b></h2>
     <p class="s-msg s-rv">Agrega la fiesta a tu calendario.</p>
     <a class="s-btn s-rv" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Cumplea%C3%B1os%20de%20Yajis%20%C2%B7%20The%20last%20twenties&amp;dates=20261213T010000Z/20261213T070000Z&amp;details=Fiesta%207%3A00%20pm%20en%20Apaxco%2C%20Centro&amp;location=19.9723647%2C-99.1671266" target="_blank" rel="noopener">Añadir a Google Calendar</a>
   </div>
@@ -1202,7 +1207,7 @@ html body .hy-foto{left:-1%;top:68.5%;width:50%;aspect-ratio:1.08;padding:0;bord
 <!-- DRESS CODE · requiere caballero.png y dama.png junto a index.html · initDresscode() -->
 <section id="k-dresscode" class="kdc" aria-label="Código de vestimenta">
   <p class="kdc-label">Toque vaquero</p>
-  <h2 class="kdc-title foil-text">Vestimenta</h2>
+  <h2 class="yr-ransom yr-tit kdc-title" aria-label="Vestimenta"><b>V</b><b>E</b><b>s</b><b>T</b><b>i</b><b>m</b><b>E</b><b>n</b><b>t</b><b>A</b></h2>
   <div class="kdc-divider" aria-hidden="true">
     <span class="kdc-line"></span>
     <svg class="kdc-rose" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2">
@@ -1232,7 +1237,7 @@ html body .hy-foto{left:-1%;top:68.5%;width:50%;aspect-ratio:1.08;padding:0;bord
 <!-- GALERÍA 3D · requiere GSAP y el array GALERIA · initGaleria() -->
 <section id="k-galeria" class="kgal" aria-label="Galería de fotos">
   <p class="kgal-label">Mis momentos</p>
-  <h2 class="kgal-title foil-text">Galería</h2>
+  <h2 class="yr-ransom yr-tit kgal-title" aria-label="Galería"><b>G</b><b>a</b><b>l</b><b>E</b><b>r</b><b>í</b><b>A</b></h2>
   <span class="kgal-ornament" aria-hidden="true"></span>
   <div class="kgal-scene" id="kgal-scene">
     <div class="kgal-ring" id="kgal-ring"></div>
@@ -1260,7 +1265,7 @@ html body .hy-foto{left:-1%;top:68.5%;width:50%;aspect-ratio:1.08;padding:0;bord
   <span class="ksb-sentinel" id="ksb-sentinel" aria-hidden="true"></span>
   <div class="ksb-stage">
     <p class="ksb-eyebrow">Con mucho cariño</p>
-    <h2 class="ksb-title foil-text">Lluvia de sobres</h2>
+    <h2 class="yr-ransom yr-tit ksb-title" aria-label="Lluvia de sobres"><b>L</b><b>l</b><b>u</b><b>V</b><b>i</b><b>a</b><br><b>D</b><b>E</b><br><b>s</b><b>O</b><b>b</b><b>r</b><b>E</b><b>s</b></h2>
 
     <button class="ksb-btn" id="ksb-btn" type="button" aria-expanded="false">
       <span class="ksb-body" id="ksb-body">
@@ -1308,7 +1313,7 @@ html body .hy-foto{left:-1%;top:68.5%;width:50%;aspect-ratio:1.08;padding:0;bord
 <!-- RSVP · Panel de Invitados (nombres asignados, con respaldo X pases) · initRsvp() -->
 <section id="k-rsvp" class="krsvp" aria-label="Confirmación de asistencia">
   <p class="krsvp-label">Confirma tu asistencia</p>
-  <h2 class="krsvp-title foil-text">R.S.V.P.</h2>
+  <h2 class="yr-ransom yr-tit krsvp-title" aria-label="R.S.V.P."><b>R</b><b>.</b><b>s</b><b>.</b><b>v</b><b>.</b><b>P</b><b>.</b></h2>
   <p class="krsvp-para" id="krsvp-para" hidden>Esta invitación es para</p>
   <p class="krsvp-hi" id="krsvp-hi" hidden></p>
   <p class="krsvp-note" id="krsvp-note"></p>
@@ -1347,7 +1352,7 @@ html body .hy-foto{left:-1%;top:68.5%;width:50%;aspect-ratio:1.08;padding:0;bord
 <!-- ÁLBUM DE FOTOS · se habilita el día del evento · initAlbum() -->
 <section id="k-album" class="kalb" aria-label="Álbum de fotos">
   <p class="kalb-label">Comparte tus fotos</p>
-  <h2 class="kalb-title foil-text">Álbum de fotos</h2>
+  <h2 class="yr-ransom yr-tit kalb-title" aria-label="Álbum de fotos"><b>Á</b><b>l</b><b>b</b><b>U</b><b>m</b><br><b>d</b><b>E</b><br><b>f</b><b>o</b><b>T</b><b>o</b><b>s</b></h2>
   <p class="kalb-text">Ayúdanos a guardar cada momento: sube aquí las fotos que tomes durante el evento.</p>
   <div class="kalb-qr" id="kalb-qr" data-fecha="2026-12-12">
     <div class="kalb-marco"><img src="qr-album.png" alt="Código QR del álbum de fotos" width="210" height="210"></div>
