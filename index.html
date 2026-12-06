@@ -1039,6 +1039,46 @@ html body .kgal-refl::after{background:linear-gradient(to bottom,rgba(246,244,24
 html body .hero-bg{-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 93%,transparent 100%),linear-gradient(to right,transparent 0,#000 6%,#000 94%,transparent 100%)!important;-webkit-mask-composite:source-in;
   mask-image:linear-gradient(to bottom,#000 0%,#000 93%,transparent 100%),linear-gradient(to right,transparent 0,#000 6%,#000 94%,transparent 100%)!important;mask-composite:intersect}
 html body .hero-content{margin-top:-2%!important}
+
+/* ===== HERO POR CAPAS (réplica de la referencia, un PNG por elemento) ===== */
+html body .hero-content{margin-top:6px!important;display:block!important;text-align:center}
+html body .hy-texto{padding:0}
+.hy-col{position:relative;z-index:3;width:100%;aspect-ratio:1144/1600;overflow:hidden;
+  background:url('./assets/papel.webp') 50% 0/cover;
+  -webkit-mask-image:linear-gradient(#000 92%,transparent);mask-image:linear-gradient(#000 92%,transparent)}
+.hy-l{position:absolute;display:block;height:auto;margin:0;transform:rotate(var(--r,0deg))}
+.hy-disco{border-radius:50%}
+.hy-disco img,.hy-disco canvas{display:block;width:100%;height:auto;aspect-ratio:1}
+.hy-disco .kdb-decor{box-shadow:0 0 22px 2px rgba(163,145,255,.25)}
+.hy-d1{width:30%;left:-4%;top:-4%}
+.hy-d2{width:30%;left:73%;top:-11%}
+.hy-srosa{width:8%;left:34%;top:4.5%;--r:-10deg}
+.hy-labios{width:14%;left:44%;top:9.5%;--r:-6deg}
+.hy-sg1{width:15%;left:63%;top:9%;--r:12deg}
+.hy-camara{width:21%;left:78%;top:4%;--r:7deg}
+.hy-splata1{width:11%;left:88%;top:22%}
+.hy-perrito{width:13%;left:89%;top:25%;--r:-8deg}
+.hy-slila{width:20%;left:-1%;top:27%}
+.hy-splata2{width:12%;left:2%;top:44%;--r:20deg}
+.hy-29{width:78%;left:12%;top:14%;z-index:2}
+.hy-29 img{display:block;width:100%;height:auto;filter:drop-shadow(0 14px 18px rgba(75,47,168,.3))}
+.hy-29 span{display:none}
+.hy-29.sin-img span{display:block;text-align:center;font:900 clamp(150px,52vw,240px)/.95 'Arial Rounded MT Bold','Nunito','Varela Round',var(--sans);letter-spacing:-.04em;
+  background:linear-gradient(160deg,#E9DEFF 0%,#B794F6 22%,#8A5CF6 48%,#6A3FE0 70%,#C9B4FF 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-stroke:1px rgba(255,255,255,.5);filter:drop-shadow(0 10px 14px rgba(75,47,168,.35))}
+html body .hy-lema{left:6%;right:4%;top:47%;z-index:3;font-size:clamp(26px,8.4vw,38px);line-height:1.15;--r:-4deg}
+.hy-sub{width:30%;left:44%;top:69.5%}
+.hy-doodle{width:8%;left:82%;top:66%}
+.hy-ge1{width:25%;left:-8%;top:61%;--r:-14deg}
+.hy-ge2{width:15%;left:89%;top:69%;--r:16deg}
+.hy-parche1{width:14%;left:49%;top:74%;--r:-8deg}
+.hy-parche2{width:13%;left:59%;top:85%;--r:10deg}
+.hy-sg2{width:10%;left:73%;top:74.5%;--r:-14deg}
+.hy-globos{width:24%;left:80%;top:80%}
+html body .hy-foto{left:-1%;top:68.5%;width:50%;aspect-ratio:1.08;padding:0;border:7px solid #8A5CF6;border-radius:4px 40px 4px 4px;
+  background:#fff;box-shadow:0 14px 26px -12px rgba(75,47,168,.45);transform:none;z-index:4;overflow:hidden}
+.hy-foto img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.hy-gorro{width:13%;left:8%;top:63.5%;z-index:5;--r:-8deg}
 </style>
 </head>
 <!-- PORTADA: papel + collage (sin sobre; si se pide, SOBRE_IMAGEN / SOBRE_VIDEO) -->
@@ -1061,11 +1101,33 @@ html body .hero-content{margin-top:-2%!important}
     <div class="hero-glows" aria-hidden="true">
       <span class="hg hg1"></span><span class="hg hg2"></span><span class="hg hg3"></span><span class="hg hg4"></span>
     </div>
-    <div class="hero-bg"><i class="hero-drift"></i></div>
+    <div class="hy-col" aria-hidden="false">
+      <div class="hy-l hy-disco hy-d1"><img src="./assets/disco-a.webp" alt="" onerror="this.parentNode.remove()"></div>
+      <div class="hy-l hy-disco hy-d2"><img src="./assets/disco-b.webp" alt="" onerror="this.parentNode.remove()"></div>
+      <img class="hy-l hy-srosa" src="./assets/estrella-rosa.webp" alt="" decoding="async" onerror="this.remove()">
+      <img class="hy-l hy-labios" src="./assets/labios.webp" alt="" decoding="async" onerror="this.remove()">
+      <img class="hy-l hy-sg1" src="./assets/estrella-glitter.webp" alt="" decoding="async" onerror="this.remove()">
+      <img class="hy-l hy-camara" src="./assets/camara-retro.webp" alt="" decoding="async" onerror="this.remove()">
+      <img class="hy-l hy-splata1" src="./assets/estrellitas-plata.webp" alt="" decoding="async" onerror="this.remove()">
+      <img class="hy-l hy-perrito" src="./assets/globo-perrito.webp" alt="" decoding="async" onerror="this.remove()">
+      <img class="hy-l hy-slila" src="./assets/estrellitas-lila.webp" alt="" decoding="async" onerror="this.remove()">
+      <img class="hy-l hy-splata2" src="./assets/estrellitas-plata.webp" alt="" decoding="async" onerror="this.remove()">
+      <div class="hy-l hy-29"><img src="./assets/numero-29.webp" alt="" onerror="this.parentNode.classList.add('sin-img');this.remove()"><span>29</span></div>
+      <h2 class="hy-l hy-lema yr-ransom" aria-label="The last twenties"><b>T</b><b>h</b><b>E</b> <b>L</b><b>a</b><b>s</b><b>T</b><br><b>T</b><b>W</b><b>E</b><b>N</b><b>T</b><b>i</b><b>E</b><b>s</b></h2>
+      <img class="hy-l hy-sub" src="./assets/subrayado-pincel.webp" alt="" decoding="async" onerror="this.remove()">
+      <img class="hy-l hy-doodle" src="./assets/destello-doodle.webp" alt="" decoding="async" onerror="this.remove()">
+      <img class="hy-l hy-ge1" src="./assets/globo-estrella.webp" alt="" decoding="async" onerror="this.remove()">
+      <img class="hy-l hy-ge2" src="./assets/globo-estrella.webp" alt="" decoding="async" onerror="this.remove()">
+      <img class="hy-l hy-parche1" src="./assets/estrella-parche-1.webp" alt="" decoding="async" onerror="this.remove()">
+      <img class="hy-l hy-parche2" src="./assets/estrella-parche-2.webp" alt="" decoding="async" onerror="this.remove()">
+      <img class="hy-l hy-sg2" src="./assets/estrella-glitter.webp" alt="" decoding="async" onerror="this.remove()">
+      <img class="hy-l hy-globos" src="./assets/globos-lila.webp" alt="" decoding="async" onerror="this.remove()">
+      <div class="hy-l hy-foto"><img src="./assets/foto-portada.webp" alt="Yajis" decoding="async"></div>
+      <img class="hy-l hy-gorro" src="./assets/gorro-fiesta.webp" alt="" decoding="async" onerror="this.remove()">
+    </div>
     <div class="hero-sweep" aria-hidden="true"><i></i></div>
     <div class="hero-dust" id="heroDust" aria-hidden="true"></div>
     <div class="hero-content" id="heroContent">
-      <div class="hy-foto hc-line"><img src="./assets/foto-portada.webp" alt="Yajis" decoding="async"></div>
       <div class="hy-texto">
         <p class="hc-line hero-xv">Mi cumpleaños</p>
         <h1 class="hc-line hero-name"><span class="foil-text">Yajis</span></h1>
@@ -2117,21 +2179,32 @@ function initAtmosfera(){
      Se anclan a las fronteras entre secciones, donde no hay texto. */
   var ESCENAS = [
     {s:'#s-mensaje', o:0, dx:1, dy:1, orn:[
-      {f:'disco-a', a:'l', v:'t', w:240, x:-130, y:-70, soft:1, op:.34}]},
+      {f:'disco-a', a:'l', v:'t', w:150, x:-72, y:-8},
+      {f:'labios', a:'r', v:'t', w:170, x:-70, y:30, r:-10, soft:1, op:.32},
+      {f:'estrellitas-lila', a:'r', v:'b', w:220, x:-110, y:-40, soft:1, op:.3}]},
     {s:'#s-cuenta', o:0, dx:-1, dy:1, orn:[
-      {f:'estrella-glitter', a:'r', v:'t', w:220, x:-110, y:-60, r:14, soft:1, op:.36}]},
+      {f:'estrella-glitter', a:'r', v:'t', w:220, x:-110, y:-60, r:14, soft:1, op:.36},
+      {f:'camara-retro', a:'l', v:'b', w:210, x:-100, y:-50, r:-12, soft:1, op:.3}]},
     {s:'#s-ubicacion', o:0, dx:1, dy:-1, orn:[
-      {f:'sombrero-lila', a:'l', v:'b', w:230, x:-120, y:-70, r:-12, soft:1, op:.3}]},
+      {f:'globo-estrella', a:'r', v:'t', w:200, x:-96, y:-40, r:12, soft:1, op:.34},
+      {f:'sombrero-lila', a:'l', v:'b', w:230, x:-120, y:-70, r:-12, soft:1, op:.32}]},
     {s:'#k-dresscode', o:0, dx:-1, dy:1, orn:[
-      {f:'disco-b', a:'r', v:'t', w:230, x:-120, y:-80, soft:1, op:.3}]},
+      {f:'disco-b', a:'r', v:'t', w:132, x:-66, y:-30},
+      {f:'bota-vaquera', a:'l', v:'b', w:200, x:-96, y:-50, r:10, soft:1, op:.32},
+      {f:'estrellitas-plata', a:'l', v:'t', w:170, x:-70, y:40, soft:1, op:.3}]},
     {s:'#k-galeria', o:0, dx:-1, dy:1, orn:[
-      {f:'globos-lila', a:'l', v:'t', w:240, x:-130, y:-70, soft:1, op:.3}]},
+      {f:'globos-lila', a:'l', v:'t', w:240, x:-130, y:-70, soft:1, op:.32},
+      {f:'cinta-washi', a:'r', v:'b', w:220, x:-90, y:-30, r:-18, soft:1, op:.34}]},
     {s:'#k-sobres', o:0, dx:1, dy:1, orn:[
-      {f:'estrella-glitter', a:'l', v:'b', w:200, x:-104, y:-60, r:-16, soft:1, op:.32}]},
+      {f:'estrella-parche-1', a:'l', v:'b', w:180, x:-80, y:-50, r:-16, soft:1, op:.34},
+      {f:'gorro-fiesta', a:'r', v:'t', w:180, x:-80, y:-40, r:14, soft:1, op:.32}]},
     {s:'#k-rsvp', o:0, dx:-1, dy:-1, orn:[
-      {f:'disco-a', a:'r', v:'b', w:230, x:-122, y:-90, soft:1, op:.28}]},
+      {f:'disco-a', a:'r', v:'b', w:158, x:-78, y:10},
+      {f:'globo-perrito', a:'l', v:'t', w:190, x:-86, y:-30, r:-10, soft:1, op:.32},
+      {f:'estrella-glitter', a:'l', v:'b', w:170, x:-80, y:-60, r:-18, soft:1, op:.3}]},
     {s:'#s-pie', o:0, dx:1, dy:-1, orn:[
-      {f:'globo-estrella', a:'r', v:'t', w:200, x:-100, y:-40, r:10, soft:1, op:.32}]}
+      {f:'globo-estrella', a:'r', v:'t', w:200, x:-100, y:-40, r:10, soft:1, op:.32},
+      {f:'estrella-parche-2', a:'l', v:'t', w:160, x:-70, y:10, r:12, soft:1, op:.3}]}
   ];
 
   var capas = [];
@@ -2439,10 +2512,10 @@ function initBola(){
 
 /* Bolas decorativas: un solo motor dibuja y cada bola visible copia el cuadro. */
 function initBolasDecor(){
-  var orns = [].filter.call(document.querySelectorAll('.atm-orn.is-sharp'), function(o){
+  var orns = [].filter.call(document.querySelectorAll('.atm-orn.is-sharp, .hy-disco'), function(o){
     var im = o.querySelector('img');
     return im && /disco-/.test(im.getAttribute('src') || '');
-  }).filter(function(o, i){ return i % 2 === 0; });
+  });
   if (!orns.length) return;
   var S = 176, fuente = document.createElement('canvas'), pinta = crearMotorBola(fuente, S, 21);
   if (!pinta) return;
@@ -2735,7 +2808,7 @@ function initNucleo(){
       { y: 0, opacity: 1, duration: 1.1, ease: 'power3.out', stagger: .13, delay: .35, clearProps: 'transform,opacity' });
     if (!window.ScrollTrigger) return;
     var st = { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: .6 };
-    gsap.to('.hero-bg', { y: -70, ease: 'none', scrollTrigger: st });
+    gsap.to('.hy-col', { y: -40, ease: 'none', scrollTrigger: st });
     gsap.fromTo('#heroContent', { y: 0, opacity: 1, filter: 'blur(0px)' },
       { y: -110, opacity: 0, filter: 'blur(10px)', ease: 'none', immediateRender: false,
         scrollTrigger: { trigger: '#hero', start: 'top top', end: '72% top', scrub: .6 } });
