@@ -1049,7 +1049,7 @@ html body .hy-texto{padding:0}
 .hy-l{position:absolute;display:block;height:auto;margin:0;transform:rotate(var(--r,0deg))}
 .hy-disco{border-radius:50%}
 .hy-disco img,.hy-disco canvas{display:block;width:100%;height:auto;aspect-ratio:1}
-.hy-disco .kdb-decor{box-shadow:0 0 22px 2px rgba(163,145,255,.25)}
+.hy-disco .kdb-decor,.kdb-decor{box-shadow:0 0 22px 2px rgba(163,145,255,.25)!important}
 .hy-d1{width:30%;left:-4%;top:-4%}
 .hy-d2{width:30%;left:73%;top:-11%}
 .hy-srosa{width:8%;left:34%;top:4.5%;--r:-10deg}
@@ -1057,7 +1057,7 @@ html body .hy-texto{padding:0}
 .hy-sg1{width:15%;left:63%;top:9%;--r:12deg}
 .hy-camara{width:21%;left:78%;top:4%;--r:7deg}
 .hy-splata1{width:11%;left:88%;top:22%}
-.hy-perrito{width:13%;left:89%;top:25%;--r:-8deg}
+.hy-perrito{width:22%;left:77%;top:31%;--r:-10deg;z-index:3}
 .hy-slila{width:20%;left:-1%;top:27%}
 .hy-splata2{width:12%;left:2%;top:44%;--r:20deg}
 .hy-29{width:78%;left:12%;top:14%;z-index:2}
@@ -2460,9 +2460,9 @@ function crearMotorBola(cv, S, ROWS){
         var s1 = Math.pow(d1, 26) * 1.5, s2 = Math.pow(d2, 34) * 1.05, s3 = Math.pow(d3, 18) * .34;
         var ambiente = .1 + a3[id] * a3[id] * .56 + (a1[id] > .86 ? .24 : 0);
         var gris = ambiente + s1;
-        R[id] = (gris * 232 + s2 * 255 + s3 * 248);
-        G[id] = (gris * 224 + s2 * 142 + s3 * 150);
-        B[id] = (gris * 230 + s2 * 192 + s3 * 196);
+        R[id] = (gris * 228 + s2 * 196 + s3 * 206);
+        G[id] = (gris * 226 + s2 * 168 + s3 * 192);
+        B[id] = (gris * 236 + s2 * 255 + s3 * 255);
         if (a2[id] > .74){ R[id] += 42 * ambiente + 14; G[id] -= 8; B[id] += 18 * ambiente + 4; }
       }
     }
