@@ -1363,30 +1363,7 @@ html body #k-sobres .ksb-open strong,html body #k-sobres .ksb-open b{color:#FFFF
   </div>
 </section>
 <!-- GALERÍA 3D · requiere GSAP y el array GALERIA · initGaleria() -->
-<section id="k-galeria" class="kgal" aria-label="Galería de fotos">
-  <p class="kgal-label">Mis momentos</p>
-  <h2 class="yr-ransom yr-tit kgal-title" aria-label="Galería"><b>G</b><b>a</b><b>l</b><b>E</b><b>r</b><b>í</b><b>A</b></h2>
-  <span class="kgal-ornament" aria-hidden="true"></span>
-  <div class="kgal-scene" id="kgal-scene">
-    <div class="kgal-ring" id="kgal-ring"></div>
-  </div>
-  <p class="kgal-hint">Desliza para girar · toca una foto</p>
 
-  <!-- initGaleria lo mueve a <body> para que ningún transform rompa el position:fixed -->
-  <div class="kgal-lb" id="kgal-lb" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
-    <button class="kgal-lb-btn kgal-lb-close" id="kgal-lb-close" type="button" aria-label="Cerrar foto">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-    </button>
-    <button class="kgal-lb-btn kgal-lb-prev" id="kgal-lb-prev" type="button" aria-label="Foto anterior">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
-    </button>
-    <img class="kgal-lb-img" id="kgal-lb-img" alt="">
-    <button class="kgal-lb-btn kgal-lb-next" id="kgal-lb-next" type="button" aria-label="Foto siguiente">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-    </button>
-    <p class="kgal-lb-count" id="kgal-lb-count" aria-live="polite"></p>
-  </div>
-</section>
 <!-- LLUVIA DE SOBRES · requiere GSAP · initSobres() -->
 <section id="k-sobres" class="ksb" aria-label="Lluvia de sobres">
   <div class="ksb-rain" id="ksb-rain" aria-hidden="true"></div>
@@ -1437,8 +1414,8 @@ html body #k-sobres .ksb-open strong,html body #k-sobres .ksb-open b{color:#FFFF
           <path d="M18 8 Q26 3 34 8"/>
           <rect x="20" y="28" width="12" height="2.5" rx="1.25" fill="currentColor" stroke="none" opacity=".5"/>
         </svg>
-        <span class="ksb-open-title">Tu presencia es nuestro regalo</span>
-        <span class="ksb-open-desc">Lo más importante para mí es contar con tu presencia. Si deseas hacernos un detalle, tendremos lluvia de sobres.</span>
+        <span class="ksb-open-title">Tu presencia es nuestro mejor regalo</span>
+        <span class="ksb-open-desc">Lo más importante para mí es contar contigo. Si deseas tener un detalle conmigo, lo que gustes será siempre bien recibido.</span>
       </span>
       <span class="ksb-hint" id="ksb-hint">Toca para abrir</span>
     </button>
@@ -1520,7 +1497,6 @@ html body #k-sobres .ksb-open strong,html body #k-sobres .ksb-open b{color:#FFFF
       <li><a href="#s-ubicacion">Ubicación</a></li>
       <li><a href="#s-calendario">Guarda la fecha</a></li>
       <li><a href="#k-dresscode">Vestimenta</a></li>
-      <li><a href="#k-galeria">Galería</a></li>
       <li><a href="#k-sobres">Lluvia de sobres</a></li>
       <li><a href="#k-rsvp">Confirmar asistencia</a></li>
       <li><a href="#k-album">Álbum de fotos</a></li>
@@ -2349,9 +2325,6 @@ function initAtmosfera(){
       {f:'disco-b', a:'r', v:'t', w:132, x:-66, y:-30},
       {f:'bota-vaquera', a:'l', v:'b', w:200, x:-96, y:-50, r:10, soft:1, op:.32},
       {f:'estrellitas-plata', a:'l', v:'t', w:170, x:-70, y:40, soft:1, op:.3}]},
-    {s:'#k-galeria', o:0, dx:-1, dy:1, orn:[
-      {f:'globos-lila', a:'l', v:'t', w:240, x:-130, y:-70, soft:1, op:.32},
-      {f:'cinta-washi', a:'r', v:'b', w:220, x:-90, y:-30, r:-18, soft:1, op:.34}]},
     {s:'#k-sobres', o:0, dx:1, dy:1, orn:[
       {f:'estrella-parche-1', a:'l', v:'b', w:180, x:-80, y:-50, r:-16, soft:1, op:.34},
       {f:'gorro-fiesta', a:'r', v:'t', w:180, x:-80, y:-40, r:14, soft:1, op:.32}]},
